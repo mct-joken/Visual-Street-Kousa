@@ -3,6 +3,26 @@
 
 第36回 全国高専プログラミングコンテスト 課題部門応募作品  
 
+<img width="2933" height="1650" alt="スライド1" src="https://github.com/user-attachments/assets/50e706da-cd19-4542-9cc7-8a7929176027" />
+<img width="2933" height="1650" alt="スライド2" src="https://github.com/user-attachments/assets/cd9330ab-a991-4ea0-b0e9-3fa4bb386174" />
+<img width="2933" height="1650" alt="スライド3" src="https://github.com/user-attachments/assets/54ffb036-cc9a-4139-ab78-19f8eafa5f9e" />
+<img width="2933" height="1650" alt="スライド4" src="https://github.com/user-attachments/assets/8ea72dba-76d6-400d-a436-9c3bb4699bcc" />
+<img width="2933" height="1650" alt="スライド5" src="https://github.com/user-attachments/assets/3ca2f04c-35e6-428d-9f5a-6e9ae79e90f5" />
+<img width="2933" height="1650" alt="スライド6" src="https://github.com/user-attachments/assets/bd7de452-4664-41cd-ae86-653e05058f7b" />
+<img width="2933" height="1650" alt="スライド7" src="https://github.com/user-attachments/assets/11315fbb-50ba-4909-b3d0-dad5c950bd42" />
+<img width="2933" height="1650" alt="スライド8" src="https://github.com/user-attachments/assets/e3de7826-c465-42ba-aa31-5d1fedae1875" />
+<img width="2933" height="1650" alt="スライド9" src="https://github.com/user-attachments/assets/5ba2485b-f0e3-4848-b763-21f273ec75a6" />
+<img width="2933" height="1650" alt="スライド10" src="https://github.com/user-attachments/assets/dca51bb9-ecaa-4846-b5a4-befdfbb36bdc" />
+<img width="2933" height="1650" alt="スライド11" src="https://github.com/user-attachments/assets/eba94b71-f765-41df-a43d-1820e0cba9ee" />
+<img width="2933" height="1650" alt="スライド12" src="https://github.com/user-attachments/assets/46f8c3e2-279b-4cba-aa05-47ba994259b8" />
+<img width="2933" height="1650" alt="スライド13" src="https://github.com/user-attachments/assets/d5384091-7e71-4cf9-a1a9-9e8858bd9487" />
+<img width="2933" height="1650" alt="スライド14" src="https://github.com/user-attachments/assets/73e6072c-47e0-4f06-b8c9-afa96ff69ba0" />
+<img width="2933" height="1650" alt="スライド15" src="https://github.com/user-attachments/assets/5d2c2af3-5fd5-4d1e-aa69-50330b247d3e" />
+<img width="2933" height="1650" alt="スライド16" src="https://github.com/user-attachments/assets/26d8d64d-c595-4073-bb1f-32630b2c5677" />
+<img width="2933" height="1650" alt="スライド17" src="https://github.com/user-attachments/assets/d306dfc9-8d8e-4492-b45b-4e39de5518e6" />
+<img width="2933" height="1650" alt="スライド18" src="https://github.com/user-attachments/assets/3bce9617-a94a-4913-bb34-2c04d76d6744" />
+<img width="2933" height="1650" alt="スライド19" src="https://github.com/user-attachments/assets/6fb56141-f370-43ea-9ee9-ce92e6e62929" />
+
 ---
 
 ## 概要
